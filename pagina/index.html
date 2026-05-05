@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doceria</title>
+    <link rel="stylesheet" href="/estilos/style.css">
+</head>
+<body>
+    <header>Doceria 🍬</header>
+
+    <main>
+        <section class="form-section">
+            <h2>Escolha um doce 🧁🍭</h2>
+
+            <input type="text" id="cliente" placeholder="Nome do cliente">
+            <input type="text" id="telefone" placeholder="Telefone do cliente">
+
+            <select id="doce">
+                <option value="">Selecione um doce</option>
+                <option value="Brigadeiro">Brigadeiro</option>
+                <option value="Bolo de cenoura">Bolo de cenoura</option>
+                <option value="Bolo de laranja">Bolo de laranja</option>
+                <option value="Palha italiana">Palha italiana</option>
+                <option value="Copo da felicidade">Copo da felicidade</option>
+            </select>
+
+            <select id="bebida">
+                <option value="">Selecione uma bebida</option>
+                <option value="Coca cola">Coca cola</option>
+                <option value="Sprite">Sprite</option>
+                <option value="Fanta uva">Fanta uva</option>
+            </select>
+
+     
+            <input type="number" id="preco" placeholder="Preço total" readonly>
+
+            <button onclick="adicionarPedido()">Adicionar Pedido</button>
+        </section>
+
+        <section class="lista-section">
+            <h2>Pedidos</h2>
+            <ul id="listaPedidos"></ul>
+
+            <h3 id="totalPedido">Total: R$ 0.00</h3>
+        </section>
+    </main>
+
+    <script src="../java/java.js"></script>
+</body>
+</html>
